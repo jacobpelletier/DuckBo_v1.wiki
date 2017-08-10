@@ -1,0 +1,4 @@
+# Welcome to the DuckBo wiki!
+This wiki will leave a detailed guide on the progress of DuckBo. This will entail descriptions on code recently completed and in progress, as well as things yet to come, goals for the future, and other things deemed necessary to spout on about.
+
+So stay tuned for further details!

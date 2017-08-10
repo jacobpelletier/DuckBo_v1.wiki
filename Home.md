@@ -3,6 +3,6 @@ This wiki will leave a detailed guide on the progress of DuckBo. This will entai
 
 So stay tuned for further details!
 
-** Latest Posts
+## Latest Posts
 
 [First Post - 8/7/17](https://github.com/jacobpelletier/DuckBo_v1/wiki/AUG-7,-2017:-First-Official-Post#hooray-our-first-post)

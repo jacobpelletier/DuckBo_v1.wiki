@@ -6,4 +6,5 @@ So stay tuned for further details!
 ## Latest Posts
 
 [First Post - 8/7/17](https://github.com/jacobpelletier/DuckBo_v1/wiki/AUG-7,-2017:-First-Official-Post#hooray-our-first-post)
+   
 [Second Post - 8/13/17](https://github.com/jacobpelletier/DuckBo_v1/wiki/AUG-13,-2017:-New-Beginnings-and-Bloody-Hunters)
